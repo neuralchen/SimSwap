@@ -4,18 +4,18 @@
 
 **Our method can realize **arbitrary face swapping** on images and videos with **one single trained model**.**
 
-SimSwap × Infistar.cc[<img width="1600" height="800" alt="微信图片_20261123131420_3397_4" src="https://github.com/user-attachments/assets/c9cb4b65-a426-46c6-b0f2-589b52fa1b93" />](https://www.infistar.cc/register?aff=JVQYAW6P&ref_source=link)
+SimSwap × Infistar.cc[<img width="1600" height="800" alt="0e6b839f-75d1-4d99-a457-f0d81d897373" src="https://github.com/user-attachments/assets/8ca9a083-8ed1-4ccb-b88c-98d9f15c7dce" />](https://www.infistar.cc/register?aff=JVQYAW6P&ref_source=link)
 
 [SimSwap × Infistar.cc](https://www.infistar.cc/register?aff=JVQYAW6P&ref_source=link)
 Claude, GPT, Gemini, Grok, DeepSeek & more — one API key, a fraction of official prices.
 
-💥 Up to 99% off: pay as little as 1% of official prices.
-✅ 100% genuine models from official channels, each independently verifiable.
-⚡ 1,000+ redundant routes with automatic failover.
-🧩 200+ models from 16 brands: text, image, and video with one key.
-🏆 Recommended by 100+ top open-source projects, including projects with 100k+ GitHub stars.
-🎯 For SimSwap developers: use the same key to debug Python scripts and prototype image or video workflows.
-🎁 SimSwap users get CNY 5 in trial credit when they sign up through SimSwap's exclusive link（https://www.infistar.cc/register?aff=JVQYAW6P&ref_source=link）.
+- 💥 Up to 99% off: pay as little as 1% of official prices.
+- ✅ 100% genuine models from official channels, each independently verifiable.
+- ⚡ 1,000+ redundant routes with automatic failover.
+- 🧩 200+ models from 16 brands: text, image, and video with one key.
+- 🏆 Recommended by 100+ top open-source projects, including projects with 100k+ GitHub stars.
+- 🎯 For SimSwap developers: use the same key to debug Python scripts and prototype image or video workflows.
+- 🎁 SimSwap users get CNY 5 in trial credit when they sign up through [SimSwap's exclusive link](https://www.infistar.cc/register?aff=JVQYAW6P&ref_source=link).
 
 Training and test code are now available!
 [ <a href="https://colab.research.google.com/github/neuralchen/SimSwap/blob/main/train.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="google colab logo"></a>](https://colab.research.google.com/github/neuralchen/SimSwap/blob/main/train.ipynb)
